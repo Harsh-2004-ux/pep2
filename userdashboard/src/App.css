@@ -1,0 +1,26 @@
+.container {
+  width: 500px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.total {
+  margin-top: 20px;
+  color: green;
+}
